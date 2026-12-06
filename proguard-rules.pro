@@ -1,0 +1,5 @@
+-keepattributes SourceFile,LineNumberTable
+-keep class com.google.mlkit.** { *; }
+-keep class com.android.billingclient.** { *; }
+-dontwarn com.google.android.gms.**
+-dontwarn com.google.mlkit.**

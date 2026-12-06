@@ -1,0 +1,28 @@
+# Secrets & Signing (NEVER COMMIT)
+release-keystore/
+*.jks
+*.keystore
+keystore.properties
+local.properties
+
+# Build outputs & binaries (NEVER COMMIT)
+build/
+.gradle/
+.gradle-dist/
+*.apk
+*.aab
+*.ap_
+*.dex
+*.class
+
+# OS & IDE
+.idea/
+*.iml
+.DS_Store
+Thumbs.db
+scratch/
+raw/
+browser_sandbox/
+docs/qa_*.png
+playstore_assets/*_master.png
+playstore_assets/*_script*.py
