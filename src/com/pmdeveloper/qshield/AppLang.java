@@ -93,6 +93,9 @@ public final class AppLang {
         m.put("Face", "ใบหน้า");
         m.put("Plate / Digits", "ป้าย / ตัวเลข");
         m.put("Custom", "วาดเอง");
+        m.put("Watch Ad for +2 Free Credits", "ดูโฆษณาสั้น รับเพิ่ม +2 ครั้งฟรี");
+        m.put("Earned +2 free credits!", "รับสิทธิ์เพิ่มฟรี +2 ครั้งแล้ว!");
+        m.put("Ad loading... please try again in a moment", "กำลังโหลดโฆษณา กรุณาลองอีกครั้งสักครู่");
         EN_TO_TH = Collections.unmodifiableMap(m);
     }
 

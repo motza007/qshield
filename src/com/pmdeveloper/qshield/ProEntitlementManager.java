@@ -26,8 +26,8 @@ import java.util.List;
  */
 public class ProEntitlementManager {
     public static final String PRODUCT_ID = "qshield_pro_lifetime";
-    public static final String FALLBACK_PRICE_TH = "฿129";
-    public static final String FALLBACK_PRICE_EN = "$3.99";
+    public static final String FALLBACK_PRICE_TH = "฿49";
+    public static final String FALLBACK_PRICE_EN = "$1.49";
 
     private static final String PREFS = "qshield_pro_prefs";
     private static final String KEY_IS_PRO = "is_pro";
